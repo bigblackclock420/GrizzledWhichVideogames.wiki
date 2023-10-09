@@ -1,0 +1,3 @@
+![image](https://github.com/bigblackclock420/GrizzledWhichVideogames/assets/113642891/5d067a9f-f393-4929-8227-3bc0a3718aac)
+![image](https://github.com/bigblackclock420/GrizzledWhichVideogames/assets/113642891/75ba7178-1daa-49f5-a11e-ca56bdc21583)
+in this part I added a username feature and made it so you have to add a username to start any of the games (math and spelling) and the math game keeps score but i am trying to add that to the spelling game   
